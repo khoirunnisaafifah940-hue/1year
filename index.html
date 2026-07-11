@@ -1,0 +1,2114 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy 1st Anniversary Bbebey | Afifah & Hendra ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@700&family=Sacramento&display=swap" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+<style>
+
+:root{
+--pink1:#fff0f5;
+--pink2:#ffd6e5;
+--pink3:#ffb3c7;
+--pink4:#ff85a2;
+--pink5:#d63384;
+--white:#ffffff;
+--dark:#444;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:linear-gradient(180deg,#fff0f5,#ffe5ee);
+overflow-x:hidden;
+color:var(--dark);
+}
+
+/* LOADING SCREEN */
+
+#loader{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:linear-gradient(135deg,#ffd6e5,#fff0f5);
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+z-index:99999;
+transition:1s;
+}
+
+#loader h1{
+font-family:'Sacramento',cursive;
+font-size:5rem;
+color:var(--pink5);
+text-align:center;
+}
+
+#loader p{
+margin-top:10px;
+font-size:1rem;
+}
+
+#openBtn{
+margin-top:25px;
+padding:15px 35px;
+border:none;
+border-radius:999px;
+background:var(--pink5);
+color:white;
+cursor:pointer;
+font-size:1rem;
+font-weight:600;
+}
+
+/* BACKGROUND PARTICLES */
+
+body::before{
+content:'';
+position:fixed;
+top:0;
+left:0;
+width:200%;
+height:200%;
+background:
+radial-gradient(circle,#ffffff 2px,transparent 2px);
+background-size:50px 50px;
+opacity:.25;
+animation:moveBg 50s linear infinite;
+pointer-events:none;
+}
+
+@keyframes moveBg{
+from{
+transform:translate(0,0);
+}
+to{
+transform:translate(-300px,-300px);
+}
+}
+
+/* HEARTS */
+
+.heart{
+position:fixed;
+bottom:-50px;
+pointer-events:none;
+animation:floatHeart linear forwards;
+z-index:1;
+}
+
+@keyframes floatHeart{
+0%{
+transform:translateY(0) rotate(0deg);
+opacity:1;
+}
+100%{
+transform:translateY(-120vh) rotate(360deg);
+opacity:0;
+}
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+padding:15px;
+background:rgba(255,255,255,.85);
+backdrop-filter:blur(15px);
+z-index:9999;
+}
+
+.nav-container{
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+}
+
+.nav-container a{
+text-decoration:none;
+color:var(--pink5);
+font-weight:600;
+transition:.3s;
+}
+
+.nav-container a:hover{
+transform:translateY(-3px);
+}
+
+/* SECTION */
+
+section{
+min-height:100vh;
+padding:100px 20px;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+}
+
+h2{
+font-family:'Dancing Script',cursive;
+font-size:4rem;
+color:var(--pink5);
+margin-bottom:25px;
+text-align:center;
+}
+
+/* HERO */
+
+#home{
+background:
+linear-gradient(
+rgba(255,240,245,.45),
+rgba(255,240,245,.45)
+),
+url("foto-cover.jpg");
+
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+
+animation:zoomBg 20s infinite alternate;
+}
+
+@keyframes zoomBg{
+from{
+background-size:100%;
+}
+to{
+background-size:115%;
+}
+}
+
+.hero-box{
+background:rgba(255,255,255,.82);
+backdrop-filter:blur(15px);
+padding:45px;
+border-radius:30px;
+text-align:center;
+max-width:850px;
+width:100%;
+box-shadow:0 20px 40px rgba(0,0,0,.08);
+}
+
+.hero-box h1{
+font-family:'Sacramento',cursive;
+font-size:6rem;
+color:var(--pink5);
+}
+
+.hero-box p{
+font-size:1.1rem;
+margin-top:10px;
+}
+
+#typing{
+margin-top:15px;
+font-weight:600;
+color:var(--pink5);
+}
+
+.btn{
+margin-top:25px;
+padding:15px 35px;
+border:none;
+border-radius:999px;
+background:var(--pink5);
+color:white;
+cursor:pointer;
+font-weight:600;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+}
+
+/* COUNTDOWN */
+
+.countdown{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+margin-top:30px;
+}
+
+.cd-box{
+background:white;
+padding:18px;
+border-radius:20px;
+min-width:95px;
+box-shadow:0 10px 20px rgba(0,0,0,.08);
+}
+
+.cd-box span{
+display:block;
+font-size:1.8rem;
+font-weight:bold;
+color:var(--pink5);
+}
+
+/* STATISTIC */
+
+.stats{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+width:100%;
+max-width:1000px;
+margin-top:50px;
+}
+
+.stat-card{
+background:white;
+padding:25px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.stat-card h3{
+font-size:2rem;
+color:var(--pink5);
+margin-bottom:10px;
+}
+
+.stat-card p{
+font-size:.9rem;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+h2{
+font-size:2.5rem;
+}
+
+.hero-box{
+padding:25px;
+width:95%;
+}
+
+.hero-box h1{
+font-size:3.8rem;
+}
+
+.countdown{
+gap:10px;
+}
+
+.cd-box{
+min-width:75px;
+padding:12px;
+}
+
+.cd-box span{
+font-size:1.3rem;
+}
+
+.stats{
+grid-template-columns:1fr 1fr;
+gap:12px;
+}
+
+.nav-container{
+gap:12px;
+font-size:.85rem;
+}
+
+#loader h1{
+font-size:3rem;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="loader">
+
+<h1>
+Afifah & Hendra ❤️
+</h1>
+
+<p>
+HAPPYY FIRSTTTT ANNIVERSARY BEBEY
+</p>
+
+<button id="openBtn">
+BUKA BEBBEYYY  ❤️
+</button>
+
+</div>
+
+<nav>
+
+<div class="nav-container">
+
+<a href="#home">Home</a>
+<a href="#journey">Journey</a>
+<a href="#gallery">Gallery</a>
+<a href="#letter">Letter</a>
+<a href="#quiz">Quiz</a>
+<a href="#game">Game</a>
+
+</div>
+
+</nav>
+
+<section id="home">
+
+<div class="hero-box">
+
+<h1>
+Afifah & Hendra
+</h1>
+
+<p>
+11 Juli 2025 • 21.00 WIB
+</p>
+
+<p id="typing"></p>
+
+<div class="countdown">
+
+<div class="cd-box">
+<span id="days">0</span>
+Hari
+</div>
+
+<div class="cd-box">
+<span id="hours">0</span>
+Jam
+</div>
+
+<div class="cd-box">
+<span id="minutes">0</span>
+Menit
+</div>
+
+<div class="cd-box">
+<span id="seconds">0</span>
+Detik
+</div>
+
+</div>
+
+<a href="#journey">
+<button class="btn">
+Mulai Cerita Kita ❤️
+</button>
+</a>
+
+</div>
+
+</section>
+
+<section id="journey">
+
+<h2>Our Journey ❤️</h2>
+
+<div class="timeline">
+
+<style>
+
+.timeline{
+max-width:900px;
+width:100%;
+position:relative;
+}
+
+.timeline::before{
+content:'';
+position:absolute;
+left:50%;
+top:0;
+width:4px;
+height:100%;
+background:var(--pink4);
+transform:translateX(-50%);
+}
+
+.timeline-item{
+width:45%;
+background:white;
+padding:20px;
+border-radius:20px;
+margin-bottom:30px;
+position:relative;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.timeline-item:nth-child(odd){
+margin-right:auto;
+}
+
+.timeline-item:nth-child(even){
+margin-left:auto;
+}
+
+.timeline-item h3{
+color:var(--pink5);
+margin-bottom:10px;
+}
+
+.timeline-item::after{
+content:'❤';
+position:absolute;
+top:20px;
+font-size:20px;
+}
+
+.timeline-item:nth-child(odd)::after{
+right:-35px;
+}
+
+.timeline-item:nth-child(even)::after{
+left:-35px;
+}
+
+@media(max-width:768px){
+
+.timeline::before{
+left:15px;
+}
+
+.timeline-item{
+width:100%;
+margin-left:25px !important;
+}
+
+.timeline-item::after{
+left:-25px !important;
+}
+
+}
+
+</style>
+
+<div class="timeline-item">
+<h3>Sebelum 11 Juli 2025 🎮</h3>
+<p>
+Kita sudah bertemu dan saling mengenal sebelum memiliki hubungan.
+Saat itu kita sering bermain game bersama, bercanda, dan menghabiskan
+banyak waktu bersama hingga tanpa sadar menjadi semakin dekat.
+</p>
+</div>
+
+<div class="timeline-item">
+<h3>11 Juli 2025 • 21.00 WIB ❤️</h3>
+<p>
+Hari dimana semuanya dimulai.
+Hari ketika hubungan ini resmi dimulai dan menjadi awal dari
+perjalanan baru yang akan kita jalani bersama.
+</p>
+</div>
+
+<div class="timeline-item">
+<h3>November 2025 🎂</h3>
+<p>
+Ulang tahun pertama Afifah yang dirayakan bersama Hendra.
+Menjadi salah satu momen spesial yang akan selalu dikenang.
+</p>
+</div>
+
+<div class="timeline-item">
+<h3>November 2025 🎂</h3>
+<p>
+Ulang tahun pertama Hendra yang dirayakan bersama Afifah.
+Menjadi salah satu momen spesial yang akan selalu dikenang.
+</p>
+</div>
+
+<div class="timeline-item">
+<h3>Januari 2026 🎆</h3>
+<p>
+Tahun baru pertama bersama.
+Memulai tahun dengan harapan, doa, dan mimpi yang ingin
+kita capai bersama di masa depan.
+</p>
+</div>
+
+<div class="timeline-item">
+<h3>2025 - 2026 ✨</h3>
+<p>
+Banyak sekali kenangan yang sudah kita lewati bersama.
+Ada tawa, ada tangis, ada bahagia, ada kecewa,
+ada duka dan juga banyak pelajaran yang kita dapatkan.
+Semua itu menjadi bagian dari cerita yang membuat hubungan
+kita bertahan sampai hari ini.
+</p>
+</div>
+
+<div class="timeline-item">
+<h3>11 Juli 2026 💖</h3>
+<p>
+Happy First Anniversary.
+Satu tahun telah berlalu dengan begitu banyak cerita.
+Terima kasih sudah menemani, bertahan,
+dan berjalan bersama sampai di titik ini.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="stats">
+
+<h2>Statistik Hubungan 💕</h2>
+
+<div class="stats">
+
+<div class="stat-card">
+<h3 id="dayTogether">365</h3>
+<p>Hari Bersama</p>
+</div>
+
+<div class="stat-card">
+<h3>∞</h3>
+<p>Tawa Bersama</p>
+</div>
+
+<div class="stat-card">
+<h3>🎮</h3>
+<p>Game Bersama</p>
+</div>
+
+<div class="stat-card">
+<h3>❤️</h3>
+<p>Kenangan Indah</p>
+</div>
+
+</div>
+
+<div style="margin-top:50px;max-width:850px;width:100%;">
+
+<div class="stat-card">
+
+<h3 style="font-size:2.5rem;">
+Countdown Anniversary Ke-2
+</h3>
+
+<p style="margin-top:15px;">
+Menuju 11 Juli 2027
+</p>
+
+<div class="countdown" style="margin-top:25px;">
+
+<div class="cd-box">
+<span id="aDays">0</span>
+Hari
+</div>
+
+<div class="cd-box">
+<span id="aHours">0</span>
+Jam
+</div>
+
+<div class="cd-box">
+<span id="aMinutes">0</span>
+Menit
+</div>
+
+<div class="cd-box">
+<span id="aSeconds">0</span>
+Detik
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="gallery">
+
+<h2>Our Memories 📸</h2>
+
+<style>
+
+.slider-container{
+position:relative;
+width:100%;
+max-width:1000px;
+overflow:hidden;
+border-radius:25px;
+box-shadow:0 15px 35px rgba(0,0,0,.1);
+}
+
+.slider{
+display:flex;
+transition:1s;
+}
+
+.slider img{
+width:100%;
+height:550px;
+object-fit:cover;
+flex-shrink:0;
+}
+
+.dots{
+display:flex;
+justify-content:center;
+gap:10px;
+margin-top:20px;
+}
+
+.dot{
+width:12px;
+height:12px;
+border-radius:50%;
+background:#ccc;
+cursor:pointer;
+}
+
+.dot.active{
+background:var(--pink5);
+}
+
+@media(max-width:768px){
+
+.slider img{
+height:350px;
+}
+
+}
+
+</style>
+
+<div class="slider-container">
+
+<div class="slider" id="slider">
+
+<img src="img/foto1.jpeg">
+<img src="img/foto2.jpeg">
+<img src="img/foto3.jpeg">
+<img src="img/foto4.jpeg">
+<img src="img/foto5.jpeg">
+<img src="img/foto6.jpeg">
+
+</div>
+
+</div>
+
+<div class="dots">
+
+<div class="dot active"></div>
+<div class="dot"></div>
+<div class="dot"></div>
+<div class="dot"></div>
+<div class="dot"></div>
+<div class="dot"></div>
+
+</div>
+
+</section>
+
+<section id="letter">
+
+<h2>Surat Untuk Hendra 💌</h2>
+
+<style>
+
+.envelope-wrapper{
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+width:100%;
+}
+
+.envelope{
+position:relative;
+width:320px;
+height:220px;
+cursor:pointer;
+transition:.6s;
+}
+
+.envelope-body{
+position:absolute;
+bottom:0;
+width:100%;
+height:180px;
+background:#ffb3c7;
+border-radius:0 0 15px 15px;
+}
+
+.envelope-top{
+position:absolute;
+top:0;
+left:0;
+width:0;
+height:0;
+border-left:160px solid transparent;
+border-right:160px solid transparent;
+border-top:120px solid #ff85a2;
+transform-origin:top;
+transition:1s;
+z-index:5;
+}
+
+.envelope.open .envelope-top{
+transform:rotateX(180deg);
+}
+
+.letter-card{
+background:white;
+max-width:850px;
+width:100%;
+padding:35px;
+border-radius:25px;
+line-height:2;
+margin-top:30px;
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+display:none;
+animation:fadeUp 1s forwards;
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(50px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.letter-card.show{
+display:block;
+}
+
+.open-text{
+margin-top:20px;
+font-weight:600;
+color:var(--pink5);
+}
+
+@media(max-width:768px){
+
+.letter-card{
+padding:20px;
+font-size:.95rem;
+}
+
+.envelope{
+transform:scale(.9);
+}
+
+}
+
+</style>
+
+<div class="envelope-wrapper">
+
+<div class="envelope" id="envelope">
+
+<div class="envelope-top"></div>
+
+<div class="envelope-body"></div>
+
+</div>
+
+<p class="open-text">
+pencet ini bebbey buat buka hihii ❤️
+</p>
+
+<div class="letter-card" id="letterContent">
+
+<h3 style="color:var(--pink5);margin-bottom:20px;">
+Untuk Hendra ❤️
+</h3>
+
+<p>
+
+Tidak terasa hari ini kita sudah melewati satu tahun bersama.
+
+<br><br>
+
+Sebelum menjadi pasangan, kita hanya dua orang yang sering
+bermain game bersama. Dari obrolan sederhana, candaan kecil,
+hingga waktu yang terus kita habiskan bersama, semuanya
+perlahan membawa kita sampai di titik ini.
+
+<br><br>
+
+Pada tanggal 11 Juli 2025 pukul 21.00 WIB,
+perjalanan kita dimulai. Sejak saat itu,
+banyak sekali hal yang sudah kita lewati bersama.
+
+<br><br>
+
+Aku masih ingat ulang tahunku di bulan November 2025
+yang menjadi ulang tahun pertama yang aku rayakan bersama kamu.
+
+<br><br>
+
+Aku juga masih ingat tahun baru pertama kita di Januari 2026,
+saat kita menyambut tahun yang baru dengan harapan dan cerita yang baru.
+
+<br><br>
+
+Selama satu tahun ini, tidak semuanya selalu mudah.
+Ada saat-saat bahagia yang membuat kita tertawa bersama,
+tetapi ada juga masa-masa sulit yang menguji kita.
+
+<br><br>
+
+Namun sampai hari ini, kita masih berada di sini,
+masih memilih satu sama lain,
+dan masih berusaha berjalan bersama.
+
+<br><br>
+
+Terima kasih untuk semua perhatian, kesabaran,
+dukungan, dan kenangan yang sudah kamu berikan.
+
+<br><br>
+
+Happy First Anniversary, Hendra.
+
+<br><br>
+
+Semoga ini bukan hanya satu tahun yang telah berlalu,
+tetapi juga menjadi awal dari banyak tahun indah
+yang akan datang.
+
+<br><br>
+
+Aku sayang kamu ❤️
+
+<br><br>
+
+— Afifah
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="love-meter">
+
+<h2>Love Meter ❤️</h2>
+
+<style>
+
+.love-box{
+width:100%;
+max-width:700px;
+background:white;
+padding:30px;
+border-radius:25px;
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+text-align:center;
+}
+
+.meter{
+width:100%;
+height:35px;
+background:#eee;
+border-radius:999px;
+overflow:hidden;
+margin-top:20px;
+}
+
+.fill{
+height:100%;
+width:0%;
+background:linear-gradient(
+90deg,
+#ff85a2,
+#d63384
+);
+transition:3s;
+}
+
+.love-percent{
+font-size:3rem;
+font-weight:bold;
+margin-top:20px;
+color:var(--pink5);
+}
+
+</style>
+
+<div class="love-box">
+
+<h3>
+Seberapa Besar Cinta Kita?
+</h3>
+
+<div class="meter">
+
+<div class="fill" id="loveFill"></div>
+
+</div>
+
+<div class="love-percent" id="lovePercent">
+
+0%
+
+</div>
+
+</div>
+
+</section>
+
+<section id="reasons">
+
+<h2>365 Alasan Aku Sayang Kamu ❤️</h2>
+
+<div class="stats">
+
+<div class="stat-card">
+<h3>😊</h3>
+<p>Karena senyummu selalu berhasil membuat hariku lebih baik.</p>
+</div>
+
+<div class="stat-card">
+<h3>🤍</h3>
+<p>Karena kamu selalu ada ketika aku membutuhkan kamuu.</p>
+</div>
+
+<div class="stat-card">
+<h3>🎮</h3>
+<p>Karena banyak kenangan indah yang kita mulai dari bermain game bersama.</p>
+</div>
+
+<div class="stat-card">
+<h3>🌷</h3>
+<p>Karena kamu menjadi bagian penting dalam hidupku.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="quiz">
+
+<h2>Love Quiz ❤️</h2>
+
+<style>
+
+.quiz-container{
+width:100%;
+max-width:700px;
+background:white;
+padding:30px;
+border-radius:25px;
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+}
+
+.quiz-question{
+font-size:1.2rem;
+font-weight:600;
+margin-bottom:20px;
+text-align:center;
+}
+
+.answer-btn{
+width:100%;
+padding:15px;
+margin-bottom:10px;
+border:none;
+border-radius:15px;
+background:#ffe5ee;
+cursor:pointer;
+font-size:1rem;
+transition:.3s;
+}
+
+.answer-btn:hover{
+transform:translateY(-3px);
+background:#ffd6e5;
+}
+
+.quiz-result{
+display:none;
+text-align:center;
+}
+
+.quiz-result h3{
+font-size:3rem;
+color:var(--pink5);
+}
+
+</style>
+
+<div class="quiz-container" id="quizContainer">
+
+<div class="quiz-question" id="question">
+Loading...
+</div>
+
+<div id="answers"></div>
+
+</div>
+
+<div class="quiz-container quiz-result" id="quizResult">
+
+<h3 id="finalScore">0/5</h3>
+
+<p id="resultMessage"></p>
+
+<button class="btn" onclick="location.reload()">
+Main Lagi ❤️
+</button>
+
+</div>
+
+</section>
+
+<section id="game">
+
+<h2>Memory Puzzle 📸</h2>
+
+<style>
+
+.puzzle-wrapper{
+width:100%;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+}
+
+#puzzle-board{
+width:306px;
+display:grid;
+grid-template-columns:repeat(3,100px);
+grid-template-rows:repeat(3,100px);
+gap:2px;
+margin-top:20px;
+}
+
+.tile{
+width:100px;
+height:100px;
+background-image:url('img/foto6.jpeg');
+background-size:300px 300px;
+cursor:pointer;
+border-radius:5px;
+transition:.3s;
+}
+
+.tile:hover{
+transform:scale(1.03);
+}
+
+.puzzle-text{
+margin-top:20px;
+font-size:1rem;
+font-weight:500;
+}
+
+@media(max-width:768px){
+
+#puzzle-board{
+transform:scale(.85);
+}
+
+}
+
+</style>
+
+<div class="puzzle-wrapper">
+
+<div id="puzzle-board">
+
+<div class="tile"></div>
+<div class="tile"></div>
+<div class="tile"></div>
+
+<div class="tile"></div>
+<div class="tile"></div>
+<div class="tile"></div>
+
+<div class="tile"></div>
+<div class="tile"></div>
+<div class="tile"></div>
+
+</div>
+
+<p class="puzzle-text">
+Susun kembali foto kenangan kita ❤️
+</p>
+
+<button class="btn" id="shuffleBtn">
+Acak Puzzle
+</button>
+
+</div>
+
+</section>
+
+<!-- MUSIC PLAYER -->
+
+<section id="music">
+
+<h2>Lagu Kita 🎵</h2>
+
+<style>
+
+.music-card{
+width:100%;
+max-width:450px;
+background:white;
+padding:25px;
+border-radius:25px;
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+text-align:center;
+}
+
+.album-cover{
+width:220px;
+height:220px;
+margin:auto;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+
+.album-cover img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.song-title{
+margin-top:20px;
+font-size:1.5rem;
+font-weight:700;
+color:var(--pink5);
+}
+
+.song-artist{
+font-size:1rem;
+opacity:.7;
+margin-top:5px;
+}
+
+.music-controls{
+margin-top:20px;
+display:flex;
+justify-content:center;
+gap:15px;
+}
+
+.music-btn{
+width:60px;
+height:60px;
+border:none;
+border-radius:50%;
+background:var(--pink5);
+color:white;
+font-size:1.2rem;
+cursor:pointer;
+transition:.3s;
+}
+
+.music-btn:hover{
+transform:scale(1.08);
+}
+
+.music-progress{
+width:100%;
+height:8px;
+background:#eee;
+border-radius:999px;
+margin-top:25px;
+overflow:hidden;
+}
+
+.music-progress-fill{
+width:0%;
+height:100%;
+background:linear-gradient(
+90deg,
+#ff85a2,
+#d63384
+);
+}
+
+.music-time{
+display:flex;
+justify-content:space-between;
+margin-top:10px;
+font-size:.85rem;
+}
+
+</style>
+
+<div class="music-card">
+
+<div class="album-cover">
+<img src="img/y.jpeg" alt="Album Cover">
+</div>
+
+<div class="song-title">
+Lagu Fav apipahh hihihi
+</div>
+
+<div class="song-artist">
+PLAY BEBBEY PLAYYY
+</div>
+
+<div class="music-controls">
+
+<button class="music-btn" id="playMusic">
+▶
+</button>
+
+</div>
+
+<div class="music-progress">
+
+<div class="music-progress-fill"
+id="musicProgress"></div>
+
+</div>
+
+<div class="music-time">
+
+<span id="currentTime">
+0:00
+</span>
+
+<span id="duration">
+0:00
+</span>
+
+</div>
+
+<audio id="musicPlayer">
+
+<source src="mp3/cus.mp3"
+type="audio/mpeg">
+
+</audio>
+
+</div>
+
+</section>
+
+<!-- FAVORITE MEMORIES -->
+
+<section id="favorite-moments">
+
+<h2>Moment Favorit Kita ❤️</h2>
+
+<div class="stats">
+
+<div class="stat-card">
+<h3>🎮</h3>
+<p>
+Sering bermain game bersama sebelum resmi menjadi pasangan.
+</p>
+</div>
+
+<div class="stat-card">
+<h3>❤️</h3>
+<p>
+11 Juli 2025 pukul 21.00 WIB,
+hari dimana semuanya dimulai.
+</p>
+</div>
+
+<div class="stat-card">
+<h3>🎂</h3>
+<p>
+Ulang tahun pertama Afifah
+bersama Hendra.
+</p>
+</div>
+
+<div class="stat-card">
+<h3>🎂</h3>
+<p>
+Ulang tahun pertama hendra
+bersama afifah.
+</p>
+</div>
+
+<div class="stat-card">
+<h3>🎆</h3>
+<p>
+Tahun baru pertama yang
+dilewati bersama.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<style>
+
+footer{
+background:linear-gradient(
+135deg,
+#ffb3c7,
+#ff85a2
+);
+padding:60px 20px;
+text-align:center;
+color:white;
+margin-top:80px;
+}
+
+.footer-title{
+font-family:'Sacramento',cursive;
+font-size:4rem;
+margin-bottom:15px;
+}
+
+.footer-text{
+max-width:700px;
+margin:auto;
+line-height:2;
+font-size:1rem;
+}
+
+.footer-date{
+margin-top:25px;
+font-size:1.1rem;
+font-weight:600;
+}
+
+.footer-heart{
+font-size:2rem;
+margin-top:20px;
+animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+
+0%{
+transform:scale(1);
+}
+
+50%{
+transform:scale(1.2);
+}
+
+100%{
+transform:scale(1);
+}
+
+}
+
+@media(max-width:768px){
+
+.footer-title{
+font-size:3rem;
+}
+
+.footer-text{
+font-size:.95rem;
+}
+
+}
+
+</style>
+
+<div class="footer-title">
+Afifah & Hendra
+</div>
+
+<div class="footer-text">
+
+Terima kasih untuk semua cerita,
+kenangan, tawa, tangis, perjuangan,
+dan kebahagiaan yang sudah kita lewati bersama.
+
+Semoga satu tahun ini menjadi awal
+dari banyak tahun indah lainnya yang akan datang.
+
+</div>
+
+<div class="footer-date">
+
+11 Juli 2025 — Selamanya ❤️
+
+</div>
+
+<div class="footer-heart">
+
+❤️
+
+</div>
+
+</footer>
+<script>
+
+/* ==========================
+   LOADING SCREEN
+========================== */
+
+const openBtn = document.getElementById("openBtn");
+const loader = document.getElementById("loader");
+
+openBtn.addEventListener("click",()=>{
+
+loader.style.opacity="0";
+
+setTimeout(()=>{
+loader.style.display="none";
+},1000);
+
+confetti({
+particleCount:250,
+spread:180,
+origin:{y:0.6}
+});
+
+});
+
+/* ==========================
+   TYPING EFFECT
+========================== */
+
+const typingText =
+"365 hari bersama, dan ini baru permulaan ❤️";
+
+let typingIndex = 0;
+
+function typingEffect(){
+
+if(typingIndex < typingText.length){
+
+document.getElementById("typing").innerHTML +=
+typingText.charAt(typingIndex);
+
+typingIndex++;
+
+setTimeout(typingEffect,80);
+
+}
+
+}
+
+typingEffect();
+
+/* ==========================
+   COUNTDOWN SEJAK JADIAN
+========================== */
+
+const startDate =
+new Date("July 11, 2025 21:00:00").getTime();
+
+setInterval(()=>{
+
+const now = new Date().getTime();
+
+const diff = now - startDate;
+
+document.getElementById("days").innerHTML =
+Math.floor(diff/(1000*60*60*24));
+
+document.getElementById("hours").innerHTML =
+Math.floor((diff%(1000*60*60*24))/(1000*60*60));
+
+document.getElementById("minutes").innerHTML =
+Math.floor((diff%(1000*60*60))/(1000*60));
+
+document.getElementById("seconds").innerHTML =
+Math.floor((diff%(1000*60))/1000);
+
+},1000);
+
+/* ==========================
+   COUNTDOWN ANNIVERSARY KE-2
+========================== */
+
+const nextAnniv =
+new Date("July 11, 2027 00:00:00").getTime();
+
+setInterval(()=>{
+
+const now = new Date().getTime();
+
+const diff = nextAnniv - now;
+
+document.getElementById("aDays").innerHTML =
+Math.floor(diff/(1000*60*60*24));
+
+document.getElementById("aHours").innerHTML =
+Math.floor((diff%(1000*60*60*24))/(1000*60*60));
+
+document.getElementById("aMinutes").innerHTML =
+Math.floor((diff%(1000*60*60))/(1000*60));
+
+document.getElementById("aSeconds").innerHTML =
+Math.floor((diff%(1000*60))/1000);
+
+},1000);
+
+/* ==========================
+   FLOATING HEARTS
+========================== */
+
+function createHeart(){
+
+const heart =
+document.createElement("div");
+
+heart.classList.add("heart");
+
+const hearts = [
+"❤️",
+"💕",
+"💖",
+"💗",
+"💞"
+];
+
+heart.innerHTML =
+hearts[
+Math.floor(
+Math.random()*hearts.length
+)
+];
+
+heart.style.left =
+Math.random()*100 + "vw";
+
+heart.style.fontSize =
+(Math.random()*20+15)+"px";
+
+heart.style.animationDuration =
+(Math.random()*5+5)+"s";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},10000);
+
+}
+
+setInterval(createHeart,500);
+
+/* ==========================
+   LOVE LETTER
+========================== */
+
+const envelope =
+document.getElementById("envelope");
+
+const letterContent =
+document.getElementById("letterContent");
+
+if(envelope){
+
+envelope.addEventListener("click",()=>{
+
+envelope.classList.toggle("open");
+
+setTimeout(()=>{
+
+letterContent.classList.add("show");
+
+},700);
+
+});
+
+}
+
+/* ==========================
+   LOVE METER
+========================== */
+
+let percent = 0;
+
+const fill =
+document.getElementById("loveFill");
+
+const percentText =
+document.getElementById("lovePercent");
+
+const loveInterval =
+setInterval(()=>{
+
+percent++;
+
+if(fill){
+fill.style.width =
+percent + "%";
+}
+
+if(percentText){
+percentText.innerHTML =
+percent + "%";
+}
+
+if(percent >= 100){
+
+clearInterval(loveInterval);
+
+if(percentText){
+percentText.innerHTML =
+"∞ ❤️";
+}
+
+}
+
+},30);
+
+/* ==========================
+   GALLERY SLIDER
+========================== */
+
+const slider =
+document.getElementById("slider");
+
+const dots =
+document.querySelectorAll(".dot");
+
+let slideIndex = 0;
+
+function moveSlider(){
+
+if(!slider) return;
+
+slideIndex++;
+
+if(slideIndex > 5){
+
+slideIndex = 0;
+
+}
+
+slider.style.transform =
+`translateX(-${slideIndex * 100}%)`;
+
+dots.forEach(dot =>
+dot.classList.remove("active")
+);
+
+if(dots[slideIndex]){
+dots[slideIndex]
+.classList.add("active");
+}
+
+}
+
+setInterval(moveSlider,3500);
+
+/* ==========================
+   QUIZ
+========================== */
+
+const quizData = [
+
+{
+q:"Kapan kita resmi jadian?",
+a:[
+"10 Juli 2025",
+"11 Juli 2025",
+"12 Juli 2025"
+],
+correct:1
+},
+
+{
+q:"Jam berapa hubungan kita dimulai?",
+a:[
+"20.00",
+"21.00",
+"22.00"
+],
+correct:1
+},
+
+{
+q:"Apa yang sering kita lakukan sebelum jadian?",
+a:[
+"Main Game",
+"Nonton Bioskop",
+"Traveling"
+],
+correct:0
+},
+
+{
+q:"Tahun baru pertama kita bersama?",
+a:[
+"2025",
+"2026",
+"2027"
+],
+correct:1
+},
+
+{
+q:"Siapa yang paling aku sayang?",
+a:[
+"Hendra",
+"Hendra",
+"Hendra"
+],
+correct:0
+}
+
+];
+
+let currentQuestion = 0;
+let score = 0;
+
+const question =
+document.getElementById("question");
+
+const answers =
+document.getElementById("answers");
+
+function loadQuestion(){
+
+if(!question) return;
+
+const q =
+quizData[currentQuestion];
+
+question.innerHTML =
+q.q;
+
+answers.innerHTML = "";
+
+q.a.forEach((answer,index)=>{
+
+const btn =
+document.createElement("button");
+
+btn.className =
+"answer-btn";
+
+btn.innerHTML =
+answer;
+
+btn.onclick = ()=>{
+
+if(index === q.correct){
+
+score++;
+
+confetti({
+particleCount:80,
+spread:100
+});
+
+}
+
+currentQuestion++;
+
+if(
+currentQuestion <
+quizData.length
+){
+
+loadQuestion();
+
+}else{
+
+showResult();
+
+}
+
+};
+
+answers.appendChild(btn);
+
+});
+
+}
+
+function showResult(){
+
+document.getElementById(
+"quizContainer"
+).style.display="none";
+
+document.getElementById(
+"quizResult"
+).style.display="block";
+
+document.getElementById(
+"finalScore"
+).innerHTML =
+score + "/5";
+
+let message = "";
+
+if(score === 5){
+
+message =
+"Perfect ❤️ Kamu mengenal perjalanan kita dengan sangat baik.";
+
+}else if(score >= 3){
+
+message =
+"Bagus ❤️ Tapi masih ada yang harus diingat nih.";
+
+}else{
+
+message =
+"Hehe, harus belajar lagi tentang cerita kita.";
+
+}
+
+document.getElementById(
+"resultMessage"
+).innerHTML =
+message;
+
+}
+
+loadQuestion();
+
+/* ==========================
+   PUZZLE
+========================== */
+
+const tiles =
+document.querySelectorAll(".tile");
+
+let positions = [
+0,1,2,
+3,4,5,
+6,7,8
+];
+
+function drawPuzzle(){
+
+tiles.forEach((tile,index)=>{
+
+const pos =
+positions[index];
+
+const x =
+-(pos%3)*100;
+
+const y =
+-Math.floor(pos/3)*100;
+
+tile.style.backgroundPosition =
+`${x}px ${y}px`;
+
+});
+
+}
+
+function shufflePuzzle(){
+
+positions.sort(
+()=>Math.random()-0.5
+);
+
+drawPuzzle();
+
+}
+
+const shuffleBtn =
+document.getElementById(
+"shuffleBtn"
+);
+
+if(shuffleBtn){
+
+shuffleBtn.addEventListener(
+"click",
+shufflePuzzle
+);
+
+}
+
+drawPuzzle();
+
+/* ==========================
+   MUSIC PLAYER
+========================== */
+
+const music =
+document.getElementById(
+"musicPlayer"
+);
+
+const playMusic =
+document.getElementById(
+"playMusic"
+);
+
+const progress =
+document.getElementById(
+"musicProgress"
+);
+
+if(playMusic){
+
+playMusic.addEventListener(
+"click",
+()=>{
+
+if(music.paused){
+
+music.play();
+
+playMusic.innerHTML =
+"❚❚";
+
+}else{
+
+music.pause();
+
+playMusic.innerHTML =
+"▶";
+
+}
+
+});
+
+}
+
+if(music){
+
+music.addEventListener(
+"timeupdate",
+()=>{
+
+const percent =
+(
+music.currentTime /
+music.duration
+) * 100;
+
+if(progress){
+
+progress.style.width =
+percent + "%";
+
+}
+
+document.getElementById(
+"currentTime"
+).innerHTML =
+formatTime(
+music.currentTime
+);
+
+document.getElementById(
+"duration"
+).innerHTML =
+formatTime(
+music.duration
+);
+
+});
+
+}
+
+function formatTime(seconds){
+
+if(isNaN(seconds))
+return "0:00";
+
+const min =
+Math.floor(seconds/60);
+
+const sec =
+Math.floor(seconds%60);
+
+return `${min}:${sec
+.toString()
+.padStart(2,"0")}`;
+
+}
+
+/* ==========================
+   SCROLL ANIMATION
+========================== */
+
+const observer =
+new IntersectionObserver(
+(entries)=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+entry.target.animate(
+[
+{
+opacity:0,
+transform:
+"translateY(50px)"
+},
+{
+opacity:1,
+transform:
+"translateY(0)"
+}
+],
+{
+duration:1000,
+fill:"forwards"
+}
+);
+
+}
+
+});
+
+}
+);
+
+document
+.querySelectorAll(
+"section,.timeline-item,.stat-card,.music-card"
+)
+.forEach(el=>{
+
+observer.observe(el);
+
+});
+
+</script>
+
+</body>
+</html>
+
